@@ -639,3 +639,18 @@ Demande : remplacer la boîte orange de « Place with mouse » par un cylindre (
 ### Fichiers modifiés
 - `.gitignore`
 - `JOURNAL.md`
+
+## Session du 2026-12-18 — Licence MIT
+
+Demande : publier le code sous licence MIT (le dépôt public n'avait aucune licence, donc « tous droits réservés » par défaut).
+
+- `LICENSE` (nouveau) : texte MIT, `Copyright (c) 2026 john3volts3` (même texte que Circle Master).
+- `README.md` : section « License » (partie anglaise) et « Licence » (partie française), avec lien vers `LICENSE`.
+- `PRD.md` : contrainte « Licence : MIT » et décision du 2026-12-18.
+- Code du plugin non modifié : `extension.copyright` reste `'2026'` ; le `.rbz` publié (v1.10.1) ne contient pas encore `LICENSE`, à ajouter à la prochaine version.
+
+### Fichiers modifiés
+- `LICENSE` (nouveau)
+- `README.md`
+- `PRD.md`
+- `JOURNAL.md`

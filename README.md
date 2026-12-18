@@ -138,6 +138,10 @@ build/
   vis_filets_generator.rbz     # Installable extension
 ```
 
+## License
+
+MIT — see [LICENSE](LICENSE).
+
 ---
 
 ---
@@ -240,3 +244,7 @@ Nécessite SketchUp Pro ou **Eneroth Solid Tools** pour l'union booléenne. Sans
 - Pas de tête de vis (DIN 933) — écrou DIN 934 uniquement
 - Chanfrein et union tap : nécessite SketchUp Pro ou le plugin **Eneroth Solid Tools**
 - Profil plastique : à valider selon le matériau et l'imprimante
+
+## Licence
+
+MIT — voir [LICENSE](LICENSE).

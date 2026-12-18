@@ -68,6 +68,7 @@ Les plugins de filetage existants pour SketchUp obligent à dessiner le profil �
 - API Ruby SketchUp ; booléens disponibles seulement avec SketchUp Pro ou l'extension gratuite Eneroth Solid Tools.
 - Tolérance interne de SketchUp (~0,001″) : impose le scale-trick pour les petits pas.
 - Diffusion : dépôt GitHub (releases avec `.rbz`) et SketchUcation (plugin `thread_generator_dro`, mis à jour par l'auteur ; chaque nouveau `.rbz` dépublie le plugin jusqu'à sa revalidation par les modérateurs ; images d'article limitées à 690 px de large).
+- Licence : MIT (fichier `LICENSE` à la racine du dépôt, depuis le 2026-12-18).
 
 ## 8. Critères d'acceptation
 
@@ -91,6 +92,7 @@ Les plugins de filetage existants pour SketchUp obligent à dessiner le profil �
 - 2026-05-03 : chanfrein de l'écrou par un outil sablier unique (un seul booléen).
 - 2026-10-09 : la génération entière est une seule opération d'annulation ; le clic de placement y est chaîné.
 - 2026-10-29 : aperçu de placement cylindrique (option « contour selon la caméra » retenue face au fil de fer à génératrices fixes) ; rayon de l'écrou = cercle passant par les sommets de l'hexagone ; axe en pointillés ajouté.
+- 2026-12-18 : code publié sous licence MIT (comme Circle Master) ; sans licence, le dépôt public restait « tous droits réservés » par défaut.
 
 **Questions ouvertes**
 - Filet à gauche, tête de vis DIN 933 : à prévoir ?
